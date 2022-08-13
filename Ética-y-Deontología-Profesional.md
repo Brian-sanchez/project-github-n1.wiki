@@ -1,4 +1,4 @@
-# Caso Práctico: Ética y Deontología Profesional
+# Caso Práctico: 
 
 1- Se habrian cometido delitos por un manejo de la informacion irresponsable
 
